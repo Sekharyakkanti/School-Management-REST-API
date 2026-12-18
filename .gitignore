@@ -1,0 +1,22 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+env/
+venv/
+.venv/
+
+# Django database
+db.sqlite3
+
+# Private settings
+.env
+
+# VS Code settings
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
